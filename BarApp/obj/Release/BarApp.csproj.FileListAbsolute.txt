@@ -1,0 +1,21 @@
+C:\Users\aldor\source\repos\BarApp\BarApp\bin\Release\BarApp.exe.config
+C:\Users\aldor\source\repos\BarApp\BarApp\bin\Release\BarApp.exe
+C:\Users\aldor\source\repos\BarApp\BarApp\bin\Release\BarApp.pdb
+C:\Users\aldor\source\repos\BarApp\BarApp\obj\Release\BarApp.csproj.AssemblyReference.cache
+C:\Users\aldor\source\repos\BarApp\BarApp\obj\Release\BarApp.Form1.resources
+C:\Users\aldor\source\repos\BarApp\BarApp\obj\Release\BarApp.Properties.Resources.resources
+C:\Users\aldor\source\repos\BarApp\BarApp\obj\Release\BarApp.csproj.GenerateResource.cache
+C:\Users\aldor\source\repos\BarApp\BarApp\obj\Release\BarApp.csproj.CoreCompileInputs.cache
+C:\Users\aldor\source\repos\BarApp\BarApp\obj\Release\BarApp.exe
+C:\Users\aldor\source\repos\BarApp\BarApp\obj\Release\BarApp.pdb
+C:\Proyecto base de datos\BarApp\BarApp\bin\Release\BarApp.exe.config
+C:\Proyecto base de datos\BarApp\BarApp\bin\Release\BarApp.exe
+C:\Proyecto base de datos\BarApp\BarApp\bin\Release\BarApp.pdb
+C:\Proyecto base de datos\BarApp\BarApp\obj\Release\BarApp.csproj.AssemblyReference.cache
+C:\Proyecto base de datos\BarApp\BarApp\obj\Release\BarApp.Form1.resources
+C:\Proyecto base de datos\BarApp\BarApp\obj\Release\BarApp.LoginForm.resources
+C:\Proyecto base de datos\BarApp\BarApp\obj\Release\BarApp.Properties.Resources.resources
+C:\Proyecto base de datos\BarApp\BarApp\obj\Release\BarApp.csproj.GenerateResource.cache
+C:\Proyecto base de datos\BarApp\BarApp\obj\Release\BarApp.csproj.CoreCompileInputs.cache
+C:\Proyecto base de datos\BarApp\BarApp\obj\Release\BarApp.exe
+C:\Proyecto base de datos\BarApp\BarApp\obj\Release\BarApp.pdb

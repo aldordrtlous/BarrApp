@@ -1,0 +1,22 @@
+C:\Users\aldor\source\repos\BarApp\BarApp\bin\Debug\BarApp.exe.config
+C:\Users\aldor\source\repos\BarApp\BarApp\bin\Debug\BarApp.exe
+C:\Users\aldor\source\repos\BarApp\BarApp\bin\Debug\BarApp.pdb
+C:\Users\aldor\source\repos\BarApp\BarApp\obj\Debug\BarApp.csproj.AssemblyReference.cache
+C:\Users\aldor\source\repos\BarApp\BarApp\obj\Debug\BarApp.Form1.resources
+C:\Users\aldor\source\repos\BarApp\BarApp\obj\Debug\BarApp.Properties.Resources.resources
+C:\Users\aldor\source\repos\BarApp\BarApp\obj\Debug\BarApp.csproj.GenerateResource.cache
+C:\Users\aldor\source\repos\BarApp\BarApp\obj\Debug\BarApp.csproj.CoreCompileInputs.cache
+C:\Users\aldor\source\repos\BarApp\BarApp\obj\Debug\BarApp.exe
+C:\Users\aldor\source\repos\BarApp\BarApp\obj\Debug\BarApp.pdb
+C:\Proyecto base de datos\BarApp\BarApp\bin\Debug\BarApp.exe.config
+C:\Proyecto base de datos\BarApp\BarApp\bin\Debug\BarApp.exe
+C:\Proyecto base de datos\BarApp\BarApp\bin\Debug\BarApp.pdb
+C:\Proyecto base de datos\BarApp\BarApp\obj\Debug\BarApp.csproj.AssemblyReference.cache
+C:\Proyecto base de datos\BarApp\BarApp\obj\Debug\BarApp.CajeroForm.resources
+C:\Proyecto base de datos\BarApp\BarApp\obj\Debug\BarApp.Form1.resources
+C:\Proyecto base de datos\BarApp\BarApp\obj\Debug\BarApp.LoginForm.resources
+C:\Proyecto base de datos\BarApp\BarApp\obj\Debug\BarApp.Properties.Resources.resources
+C:\Proyecto base de datos\BarApp\BarApp\obj\Debug\BarApp.csproj.GenerateResource.cache
+C:\Proyecto base de datos\BarApp\BarApp\obj\Debug\BarApp.csproj.CoreCompileInputs.cache
+C:\Proyecto base de datos\BarApp\BarApp\obj\Debug\BarApp.exe
+C:\Proyecto base de datos\BarApp\BarApp\obj\Debug\BarApp.pdb
